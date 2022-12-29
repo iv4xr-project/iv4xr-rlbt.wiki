@@ -1,8 +1,10 @@
-## RLBT
+## __RLbT__
 
-Welcome to the RLBT wiki!
+Welcome to the __RLbT__ wiki!
 
-RLBT is a tool RLbT that applies the curiosity-based Reinforcement Learning solution for automated testing of games. 
+__RLbT__ is a tool that applies curiosity-based Reinforcement Learning for automated testing of games. __RLbT__ represents high level actions in the game, such as interacting with an entity or moving to an entity, as possible choices for the RL agent and the corresponding reward is computed based on the resulting state after the action has been performed. __RLbT__ does explorative testing to increase coverage of the game under test, hence the reward function tries to encourage the RL agent to explore as much new areas of the game as possible, hence the agent is encouraged to be curious. __RLbT__ keeps track of the coverage information as well as additional data, such as the agent's positions for calculating spatial coverage, and reports it at the end of the exploration session.
+
+__RLbT__ works in two different modes: 1) single-agent mode and 2) multi-agent mode. In the single agent mode, a single player is deployed in the game and performs actions, while in the multi-agent mode multiple agents are deployed. In the later case, the agents are specialised into active and passive (observer) agents. The active agent (typically there would be one per session) performs the actions in the game environment while the passive agents observe the environment and report their observations to the active agent. 
 
 ### Document structure
 
