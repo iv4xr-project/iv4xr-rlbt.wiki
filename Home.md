@@ -21,13 +21,17 @@ __RLBT__ build is managed by Maven, and it should suffice to run the following c
 
 > mvn clean package -DskipTests
 
-which should perform a basic build and produce an executable jar `RLBT-x.x.x-jar-with-dependencies.jar` in the `target` folder. 
-To have a flavour of RLBT run the following command
+which should perform a basic build and produce an executable jar `iv4xr-rlbt-x.x-jar-with-dependencies.jar` in the `target` folder. 
+To have a flavour of RLBT (Single-agent mode) run the following command
 
-> java -jar target/RLBT-x.x.x-jar-with-dependencies.jar -sbt
+    java -jar target/iv4xr-rlbt-x.x-jar-with-dependencies.jar -trainingMode -burlapConfig src/test/resources/configurations/burlap_test.config -sutConfig src/test/resources/configurations/lrLevelSingleAgent.config.config
+	
+To have a flavour of RLBT (Multi-agent mode) run the following command
+	
+	java -jar target/iv4xr-rlbt-x.x-jar-with-dependencies.jar -multiagentTrainingMode -burlapConfig src/test/resources/configurations/burlap_test.config -sutConfig src/test/resources/configurations/lrLevelMultiAgent.config
 
-This launches __RLBT__ on a simple example model distributed with the package. If all works correctly, the tool prints the message 
-
-> Coverage calculation: 100.0%
-
-and creates the folder *rlbt-files*, with one subfolder: *results*.
+This launches RLBT on a simple example model distributed with the package. If all works correctly, the tool prints the log messages and 
+creates the folder *rlbt-files*. The output files are stored in subfolder: *results/$trainingmode$/$timestamp$*. 
+RLbT produces the following output files:
+a) 'episodesummary.csv' - contains the summary of training episodes including number of action and reward sequence, coverage achieved in an episode and globally, time for an episode.
+b)'qtable.ser' - trained Q-table after training episodes
