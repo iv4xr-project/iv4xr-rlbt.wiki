@@ -11,8 +11,6 @@ __RLbT__ works in two different modes: 1) single-agent mode and 2) multi-agent m
 - [First run](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#first-run--)
 - [__RLBT__ output](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#rlbt-output--)
 - [__RLBT__ parameters](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#rlbt-parameters--)
-- Supported systems
-  - [LabRecruits](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#labrecruit-example-)
 - [References](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#references-)
 
 ### First run  <a name="firstRun"></a>
