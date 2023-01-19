@@ -9,11 +9,10 @@ __RLbT__ works in two different modes: 1) single-agent mode and 2) multi-agent m
 ### Document structure
 
 - [First run](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#first-run--)
-- [LabRecruits example](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#labrecruit-example-)
 - [__RLBT__ output](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#rlbt-output-)
 - [__RLBT__ parameters](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#rlbt-parameters-)
 - Supported systems
-  - [Lab Recruits](./LabRecruits)
+  - [LabRecruits](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#labrecruit-example-)
 - [References](https://github.com/iv4xr-project/iv4xr-rlbt/wiki#references-)
 
 ### First run  <a name="firstRun"></a>
@@ -31,7 +30,16 @@ To have a flavour of RLBT (Multi-agent mode) run the following command
 	java -jar target/iv4xr-rlbt-x.x-jar-with-dependencies.jar -multiagentTrainingMode -burlapConfig src/test/resources/configurations/burlap_test.config -sutConfig src/test/resources/configurations/lrLevelMultiAgent.config
 
 This launches RLBT on a simple example model distributed with the package. If all works correctly, the tool prints the log messages and 
-creates the folder *rlbt-files*. The output files are stored in subfolder: *results/$trainingmode$/$timestamp$*. 
-RLbT produces the following output files:
-a) 'episodesummary.csv' - contains the summary of training episodes including number of action and reward sequence, coverage achieved in an episode and globally, time for an episode.
-b)'qtable.ser' - trained Q-table after training episodes
+creates the folder *rlbt-files*. The output files are stored in subfolder: *results/$level-name$/$trainingmode$/$timestamp$*. 
+
+### __RLBT__ output  <a name="rlbtOutput"></a>
+By default, __RLBT__ creates a folder named *rlbt-files* in the same location __RLBT__ is run. 
+Results of __RLBT__ running on a *$level-name$* on a specific training *$mode$* on a specific *$timestamp$* are stored inside Folder *rlbt-files* in the 
+following sub-folder: *results/$level-name$/$mode$/$timestamp$*. 
+__RLBT__ produces the following output files: 
+
+- *episodesummary.csv*: containing the summary of training episodes including
+   - *number of action performed* in each episode
+   - *total reward/penalty obtained* in each episode
+   - *entity coverage* achieved per episode and globally : measured by the percentage of elements that the agent is able to interact with during the training session
+   - *time* : training time
