@@ -47,9 +47,9 @@ __RLBT__ produces the following output files:
 ### __RLBT__ parameters  <a name="rlbtParameter"></a>
 #### BURLAP Q-learning configuration file  <a name="burlaprlbtParameter"></a>
 BURLAP Q-learning configuration file is a text file where each line contains a parameter and its value separated by an equal (=) symbol. Available parameters are:
-    - *burlap.algorithm*: only QLearning is available for now
-    - *burlap.qlearning.qinit*: initial Q-value to use everywhere
-    - *burlap.qlearning.lr*: value of learning rate. Learning rate determines to what extent newly acquired information overrides old information. A factor of 0 makes the agent learn nothing (exclusively exploiting prior knowledge), while a factor of 1 makes the agent consider only the most recent information (ignoring prior knowledge to explore possibilities).
+   - *burlap.algorithm*: only QLearning is available for now
+   - *burlap.qlearning.qinit*: initial Q-value to use everywhere
+   - *burlap.qlearning.lr*: value of learning rate. Learning rate determines to what extent newly acquired information overrides old information. A factor of 0 makes the agent learn nothing (exclusively exploiting prior knowledge), while a factor of 1 makes the agent consider only the most recent information (ignoring prior knowledge to explore possibilities).
     - *burlap.qlearning.gamma*: value for gamma (discount factor). It determines the importance of future rewards. A factor of 0 will make the agent only considering current rewards, while a factor approaching 1 will make it strive for a long-term high reward.
     - *burlap.qlearning.epsilonval*: value of epsilon parameter for Epsilon-Greedy algorithm. Here, Epsilon-Greedy method is used to balance exploration and exploitation while interacting with the Reinforcement Learning environment.
     - *burlap.qlearning.out_qtable*: path to the Q-table
@@ -73,7 +73,7 @@ SUT configuration file is a text file where each line contains a parameter and i
     - *labrecruits.rewardtype* : Reward type is either 'Sparse' or 'CuriousityDriven'. In 'Sparse' reward type follows a classic RL approach based on the intrinsic sparse reward received from the environment. 'CuriousityDriven' RL approach follows a reward mechanism that enables the agent to explore the space of interactions in the game.
 
 - For single-agent training mode, the name of the RL agent should be defined:
- - *labrecruits.agent_id* : name of the agent in the Lab Recruits level
+     - *labrecruits.agent_id* : name of the agent in the Lab Recruits level
 
 - For multi-agent training mode, Available parameters are:
     - *labrecruits.agentpassive_id*: name of the passive agent in the Lab Recruits level
