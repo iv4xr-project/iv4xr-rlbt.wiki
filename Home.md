@@ -79,3 +79,10 @@ SUT configuration file is a text file where each line contains a parameter and i
     - *labrecruits.agentpassive_id*: name of the passive agent in the Lab Recruits level
     - *labrecruits.agentactive_id*: name of the active agent in the Lab Recruits level
    
+### References <a name="references"></a>
+<a id="1">[1]</a> 
+R. Ferdous, F. M. Kifetew, D. Prandi, A. Susi.
+*Towards Agent-Based Testing of 3D Games using Reinforcement Learning.*
+37th IEEE/ACM International Conference on Automated Software Engineering 2022. 
+[doi:[10.1007/978-3-030-88106-1_5](https://doi.org/10.1145/3551349.3560507)](https://dl.acm.org/doi/abs/10.1145/3551349.3560507). 
+
